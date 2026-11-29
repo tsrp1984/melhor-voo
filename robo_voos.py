@@ -16,9 +16,9 @@ MINHAS_BUSCAS = [
         "destino": "THE",                  # Viagem 1: Chegada
         "data_inicio": "2027-03-01",       # Início do período disponível
         "data_fim": "2027-03-31",          # Fim do período disponível
-        "dias_min": 8,                     # Mínimo de 7 dias
-        "dias_max": 11,                    # Máximo de 15 dias
-        "preco_maximo": 1000,              # Seu limite real de preço (R$)
+        "dias_min": 7,                     # Mínimo de 7 dias
+        "dias_max": 12,                    # Máximo de 15 dias
+        "preco_maximo": 900,              # Seu limite real de preço (R$)
         "aceita_escalas": True,            # True = aceita conexões | False = só direto
         "sem_troca_aeroporto": True,       # True = proíbe mudar de aeroporto na conexão
         "passo_dias_ida": 2,               # Testa datas de ida de 2 em 2 dias
@@ -30,8 +30,8 @@ MINHAS_BUSCAS = [
         "data_inicio": "2027-03-01",
         "data_fim": "2027-03-31",
         "dias_min": 3,
-        "dias_max": 7,
-        "preco_maximo": 400,
+        "dias_max": 8,
+        "preco_maximo": 500,
         "aceita_escalas": True,
         "sem_troca_aeroporto": True,
         "passo_dias_ida": 2,
