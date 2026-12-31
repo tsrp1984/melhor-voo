@@ -13,12 +13,12 @@ from playwright.sync_api import sync_playwright
 MINHAS_BUSCAS = [
     {
         "origem": "GIG",                   # Viagem 1: Saída
-        "destino": "SLZ",                  # Viagem 1: Chegada
+        "destino": "THE",                  # Viagem 1: Chegada
         "data_inicio": "2027-06-01",       # Início do período disponível
         "data_fim": "2027-07-31",          # Fim do período disponível
-        "dias_min": 8,                     # Mínimo de 7 dias
-        "dias_max": 14,                    # Máximo de 15 dias
-        "preco_maximo": 800,              # Seu limite real de preço (R$)
+        "dias_min": 5,                     # Mínimo de 7 dias
+        "dias_max": 9,                    # Máximo de 15 dias
+        "preco_maximo": 1000,              # Seu limite real de preço (R$)
         "aceita_escalas": True,            # True = aceita conexões | False = só direto
         "sem_troca_aeroporto": True,       # True = proíbe mudar de aeroporto na conexão
         "passo_dias_ida": 4,               # Testa datas de ida de 2 em 2 dias
@@ -31,7 +31,7 @@ MINHAS_BUSCAS = [
         "data_fim": "2027-07-31",
         "dias_min": 8,
         "dias_max": 14,
-        "preco_maximo": 920,
+        "preco_maximo": 1000,
         "aceita_escalas": True,
         "sem_troca_aeroporto": True,
         "passo_dias_ida": 4,
